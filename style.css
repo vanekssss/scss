@@ -1,0 +1,38 @@
+body {
+  color: #333;
+}
+
+h1 {
+  font-size: 24px;
+  color: #3498db;
+}
+
+header {
+  background: #f4f4f4;
+}
+header nav ul {
+  list-style: none;
+}
+header nav ul li {
+  display: inline-block;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: #3498db;
+}
+
+.btn {
+  background: #3498db;
+  color: white;
+}
+.btn:hover {
+  background: rgb(33.1380753138, 125.1882845188, 186.8619246862);
+}
+
+.btn {
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
